@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Axonflow — AI automation that runs your repetitive work so your team can focus on what matters. Join the waitlist.">
+    <title>Axonflow — AI automation for modern teams</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav">
+            <a class="brand" href="#top" aria-label="Axonflow home">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-name">Axonflow</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#how">How it works</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a class="nav-cta" href="#waitlist">Join waitlist</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="hero-inner">
+                <span class="eyebrow">Private beta — Spring 2026</span>
+                <h1>AI automation that actually ships your work.</h1>
+                <p class="lede">
+                    Axonflow connects to your tools, learns your playbooks, and runs the repetitive
+                    work end-to-end — so your team can focus on the decisions only humans should make.
+                </p>
+
+                <form id="waitlist" class="waitlist" novalidate>
+                    <label class="sr-only" for="email">Work email</label>
+                    <input
+                        id="email"
+                        name="email"
+                        type="email"
+                        autocomplete="email"
+                        placeholder="you@company.com"
+                        required
+                    >
+                    <button type="submit">Join the waitlist</button>
+                    <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+                </form>
+
+                <p class="trust">No spam. Early access invitations sent in small batches.</p>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orb orb-a"></div>
+                <div class="orb orb-b"></div>
+                <div class="orb orb-c"></div>
+                <div class="grid"></div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <h2>Built for operators, not prompt engineers.</h2>
+            <div class="feature-grid">
+                <article class="feature">
+                    <div class="feature-icon" aria-hidden="true">01</div>
+                    <h3>Connect in minutes</h3>
+                    <p>Plug into Gmail, Slack, HubSpot, Notion, Stripe, and 60+ other tools with one click.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-icon" aria-hidden="true">02</div>
+                    <h3>Teach by example</h3>
+                    <p>Show Axonflow how you do it once. It learns the pattern and handles the long tail.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-icon" aria-hidden="true">03</div>
+                    <h3>Humans stay in control</h3>
+                    <p>Approval gates, audit trails, and full visibility on every action the agent takes.</p>
+                </article>
+                <article class="feature">
+                    <div class="feature-icon" aria-hidden="true">04</div>
+                    <h3>Secure by default</h3>
+                    <p>SOC 2 Type II in progress. Your data is encrypted, isolated, and never used to train models.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="how" class="how">
+            <h2>From inbox chaos to shipped work.</h2>
+            <ol class="steps">
+                <li>
+                    <span class="step-num">1</span>
+                    <h3>Describe the workflow</h3>
+                    <p>Tell Axonflow the job in plain English, or record yourself doing it once.</p>
+                </li>
+                <li>
+                    <span class="step-num">2</span>
+                    <h3>Review the plan</h3>
+                    <p>See the steps, the tools it will touch, and the guardrails — before anything runs.</p>
+                </li>
+                <li>
+                    <span class="step-num">3</span>
+                    <h3>Run on autopilot</h3>
+                    <p>Axonflow executes on triggers, asks for approval when needed, and reports back.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section id="faq" class="faq">
+            <h2>Questions, answered.</h2>
+            <div class="faq-grid">
+                <details>
+                    <summary>When does early access open?</summary>
+                    <p>We're onboarding small batches through Spring 2026. Join the waitlist for priority access.</p>
+                </details>
+                <details>
+                    <summary>How is this different from Zapier or n8n?</summary>
+                    <p>Traditional automation tools need rigid if-this-then-that rules. Axonflow handles messy, judgment-based work — reading context, making decisions, writing output.</p>
+                </details>
+                <details>
+                    <summary>What about my data?</summary>
+                    <p>Encrypted at rest and in transit. We never use your data to train models. You can delete everything at any time.</p>
+                </details>
+                <details>
+                    <summary>How much will it cost?</summary>
+                    <p>Usage-based pricing with a free tier for solo operators. Waitlist members get 3 months free on paid plans.</p>
+                </details>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="cta-card">
+                <h2>Be first in line.</h2>
+                <p>Waitlist members get priority onboarding, founder office hours, and 3 months free.</p>
+                <a class="cta-btn" href="#waitlist">Join the waitlist</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span class="brand">
+                <span class="brand-mark" aria-hidden="true"></span>
+                <span class="brand-name">Axonflow</span>
+            </span>
+            <p>&copy; 2026 Axonflow Labs. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
