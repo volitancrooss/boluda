@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Consentimiento Informado — Extensiones de Pestañas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --rosa: #E91E63;
+    --rosa-pastel: #FCE4EC;
+    --negro: #1A1A1A;
+    --gris: #6b6b6b;
+    --gris-claro: #e5e5e5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--negro);
+    background: #f5f5f5;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    padding: 18mm 16mm;
+    background: white;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    position: relative;
+  }
+  header.brand {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 2px solid var(--rosa);
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+  }
+  .brand-name {
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: var(--negro);
+  }
+  .brand-name span { color: var(--rosa); }
+  .brand-sub {
+    font-size: 11px;
+    color: var(--gris);
+    margin-top: 2px;
+  }
+  .doc-id {
+    font-size: 10px;
+    color: var(--gris);
+    text-align: right;
+  }
+  h1 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--negro);
+    margin-bottom: 4px;
+    line-height: 1.25;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--gris);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  h2 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--rosa);
+    margin: 18px 0 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--rosa-pastel);
+  }
+  h3 {
+    font-size: 12px;
+    font-weight: 600;
+    margin: 12px 0 6px;
+  }
+  p, li {
+    font-size: 11px;
+    color: var(--negro);
+    margin-bottom: 6px;
+  }
+  ul {
+    padding-left: 18px;
+    margin-bottom: 8px;
+  }
+  .data-block {
+    background: var(--rosa-pastel);
+    padding: 12px 14px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 16px;
+  }
+  .field {
+    font-size: 11px;
+    color: var(--negro);
+  }
+  .field strong {
+    display: block;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--gris);
+    margin-bottom: 2px;
+    font-weight: 600;
+  }
+  .field .line {
+    display: inline-block;
+    border-bottom: 1px solid var(--negro);
+    min-width: 100%;
+    height: 14px;
+  }
+  .checkbox {
+    display: inline-block;
+    width: 11px;
+    height: 11px;
+    border: 1.5px solid var(--negro);
+    border-radius: 2px;
+    vertical-align: middle;
+    margin-right: 6px;
+  }
+  .declarations li {
+    list-style: none;
+    margin-bottom: 8px;
+    padding-left: 0;
+  }
+  .image-options {
+    background: #fafafa;
+    padding: 10px 14px;
+    border-radius: 6px;
+    border: 1px solid var(--gris-claro);
+  }
+  .image-options p { margin-bottom: 6px; }
+  .signatures {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .sign-box {
+    border-top: 1px solid var(--negro);
+    padding-top: 6px;
+    text-align: center;
+    font-size: 10px;
+    color: var(--gris);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .sign-line {
+    height: 60px;
+  }
+  .footer-note {
+    margin-top: 16px;
+    font-size: 9px;
+    color: var(--gris);
+    text-align: center;
+    border-top: 1px solid var(--gris-claro);
+    padding-top: 8px;
+  }
+  .warning {
+    background: #fff3cd;
+    border-left: 3px solid #f0ad4e;
+    padding: 8px 12px;
+    font-size: 10px;
+    margin-bottom: 16px;
+    border-radius: 4px;
+  }
+  @media print {
+    html, body { background: white; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      max-width: none;
+      min-height: 0;
+      padding: 14mm 14mm;
+    }
+    .warning { display: none; }
+    .no-print { display: none; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="brand">
+    <div>
+      <div class="brand-name">@<span>pinkwinklz</span></div>
+      <div class="brand-sub">Calima Digital · Lash Studio</div>
+    </div>
+    <div class="doc-id">
+      Consentimiento Informado<br/>
+      Ref: __________________<br/>
+      Fecha: ___ / ___ / ______
+    </div>
+  </header>
+
+  <h1>Consentimiento informado</h1>
+  <div class="subtitle">Tratamiento de extensiones de pestañas</div>
+
+  <div class="warning no-print">
+    ⚠️ Documento orientativo. Personalízalo con tus datos antes de imprimir. [REVISAR CON GESTORÍA] si tu volumen es alto.
+  </div>
+
+  <h2>Datos del profesional</h2>
+  <div class="data-block">
+    <div class="field"><strong>Nombre</strong><span class="line"></span></div>
+    <div class="field"><strong>NIF</strong><span class="line"></span></div>
+    <div class="field" style="grid-column: 1 / -1;"><strong>Domicilio profesional</strong><span class="line"></span></div>
+    <div class="field"><strong>Teléfono</strong><span class="line"></span></div>
+    <div class="field"><strong>Email</strong><span class="line"></span></div>
+  </div>
+
+  <h2>Datos de la clienta</h2>
+  <div class="data-block">
+    <div class="field" style="grid-column: 1 / -1;"><strong>Nombre completo</strong><span class="line"></span></div>
+    <div class="field"><strong>DNI</strong><span class="line"></span></div>
+    <div class="field"><strong>Fecha de nacimiento</strong><span class="line"></span></div>
+    <div class="field"><strong>Teléfono</strong><span class="line"></span></div>
+    <div class="field"><strong>Email</strong><span class="line"></span></div>
+  </div>
+
+  <h2>1. En qué consiste el tratamiento</h2>
+  <p>Las extensiones de pestañas son fibras sintéticas que se adhieren una a una a la pestaña natural mediante un adhesivo profesional cosmético (cianoacrilato cosmético). La duración media es de 3 a 4 semanas y requieren mantenimientos periódicos para conservar su densidad y aspecto.</p>
+  <p>El procedimiento dura entre 1,5 y 3 horas según la técnica (clásico, híbrido o volumen) y se realiza con la clienta en posición decúbito supino con los párpados cerrados durante toda la sesión.</p>
+
+  <h2>2. Posibles efectos adversos</h2>
+  <p>Aunque infrecuentes, pueden producirse:</p>
+  <ul>
+    <li>Irritación ocular, picor, enrojecimiento o lagrimeo.</li>
+    <li>Reacción alérgica al adhesivo (cianoacrilato) o a los materiales empleados.</li>
+    <li>Caída anticipada de pestañas naturales.</li>
+    <li>Sensibilidad temporal a la luz.</li>
+    <li>En casos excepcionales, blefaritis o conjuntivitis.</li>
+  </ul>
+
+  <h2>3. Declaración de la clienta</h2>
+  <ul class="declarations">
+    <li><span class="checkbox"></span>No padezco ninguna enfermedad ocular activa (conjuntivitis, blefaritis, orzuelos, sequedad ocular severa).</li>
+    <li><span class="checkbox"></span>No he sufrido reacciones alérgicas previas al adhesivo cianoacrilato ni a productos similares.</li>
+    <li><span class="checkbox"></span>He informado de cualquier tratamiento médico, oftalmológico o farmacológico en curso que pueda interferir con el procedimiento.</li>
+    <li><span class="checkbox"></span>He informado si estoy embarazada o en periodo de lactancia.</li>
+    <li><span class="checkbox"></span>Entiendo que debo seguir las indicaciones de cuidado posterior facilitadas por la profesional.</li>
+    <li><span class="checkbox"></span>Entiendo que el resultado depende del estado natural de mis pestañas y puede variar respecto a las fotos de referencia.</li>
+  </ul>
+
+  <h2>4. Cuidados posteriores</h2>
+  <p>Me comprometo a:</p>
+  <ul>
+    <li>No mojar las pestañas durante las primeras 24 horas.</li>
+    <li>No aplicar cosméticos oleosos en la zona ocular.</li>
+    <li>No frotarme los ojos ni usar rizadores de pestañas.</li>
+    <li>Limpiar las pestañas con espuma específica cada 2 días.</li>
+    <li>Acudir a los mantenimientos en los plazos recomendados.</li>
+  </ul>
+
+  <h2>5. Política de cancelación</h2>
+  <p>Si necesito cancelar la cita, lo comunicaré con un mínimo de <strong>24 horas de antelación</strong>. En caso contrario, la próxima cita podrá requerir señal por adelantado descontable del servicio.</p>
+
+  <h2>6. Protección de datos (RGPD)</h2>
+  <p>Mis datos personales serán tratados conforme al <strong>Reglamento (UE) 2016/679 (RGPD)</strong> y a la <strong>LOPDGDD 3/2018</strong>, con la finalidad exclusiva de la gestión del servicio profesional. Podré ejercer los derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo al email del profesional indicado al inicio. Reclamaciones: Agencia Española de Protección de Datos (www.aepd.es).</p>
+
+  <h2>7. Uso de imagen <span style="font-weight:400;font-size:10px;color:var(--gris);">(opcional)</span></h2>
+  <div class="image-options">
+    <p><span class="checkbox"></span><strong>Autorizo</strong> el uso de fotografías del antes/después en redes sociales y material profesional, sin rostro completo identificable.</p>
+    <p><span class="checkbox"></span><strong>NO autorizo</strong> el uso de mi imagen.</p>
+  </div>
+
+  <p style="margin-top: 16px; font-size: 11px;"><strong>He leído, entendido y acepto las condiciones expuestas.</strong></p>
+
+  <div class="signatures">
+    <div>
+      <div class="sign-line"></div>
+      <div class="sign-box">Firma de la clienta &nbsp;·&nbsp; Fecha</div>
+    </div>
+    <div>
+      <div class="sign-line"></div>
+      <div class="sign-box">Firma del profesional &nbsp;·&nbsp; Fecha</div>
+    </div>
+  </div>
+
+  <div class="footer-note">
+    @pinkwinklz · Calima Digital — Documento orientativo elaborado conforme a normativa española vigente. Versión 1.0
+  </div>
+</div>
+</body>
+</html>

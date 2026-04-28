@@ -1,0 +1,365 @@
+{
+  "meta": {
+    "marca": "@pinkwinklz",
+    "submarca": "Calima Digital",
+    "version": "1.0",
+    "total_captions": 50,
+    "categorias": ["emocional", "viral", "educativo", "venta_directa", "engagement"]
+  },
+  "captions": [
+    {
+      "id": 1,
+      "categoria": "emocional",
+      "caption": "Hay clientas que vienen por las pestañas y se quedan por la conversación 💕",
+      "hashtags_sugeridos": ["#lashtech", "#pestañasextensiones", "#beautylover", "#autocuidado", "#pinkwinklz"],
+      "mejor_horario": "19:00-22:00"
+    },
+    {
+      "id": 2,
+      "categoria": "emocional",
+      "caption": "Empecé hace [X] meses y todavía me emociono cada vez que ven el resultado.",
+      "hashtags_sugeridos": ["#emprendedora", "#lashtech", "#beautybusiness", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-22:00"
+    },
+    {
+      "id": 3,
+      "categoria": "emocional",
+      "caption": "Mi parte favorita no es ponerlas, es cuando abren los ojos y se ven.",
+      "hashtags_sugeridos": ["#lashtech", "#beforeandafter", "#pestañas", "#beautymoment", "#pinkwinklz"],
+      "mejor_horario": "19:00-22:00"
+    },
+    {
+      "id": 4,
+      "categoria": "emocional",
+      "caption": "Esto no es un servicio, es una hora donde NADIE te molesta. Tú, tranquila, en silencio. Y sales guapísima.",
+      "hashtags_sugeridos": ["#autocuidado", "#meTime", "#lashtech", "#beautyritual", "#pinkwinklz"],
+      "mejor_horario": "20:00-22:00"
+    },
+    {
+      "id": 5,
+      "categoria": "emocional",
+      "caption": "Recordatorio: invertir en ti misma no es un capricho.",
+      "hashtags_sugeridos": ["#autocuidado", "#mujeresempoderadas", "#beautyinvestment", "#lashes", "#pinkwinklz"],
+      "mejor_horario": "08:00-09:00"
+    },
+    {
+      "id": 6,
+      "categoria": "emocional",
+      "caption": "Lo que pasa en mi cabina se queda en mi cabina (menos las fotos, esas las subo 📸).",
+      "hashtags_sugeridos": ["#lashstudio", "#lashtech", "#cabinabeauty", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 7,
+      "categoria": "emocional",
+      "caption": "La mejor versión de ti es la que te hace sentir bien al mirarte al espejo.",
+      "hashtags_sugeridos": ["#autoestima", "#beautyfromwithin", "#lashes", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 8,
+      "categoria": "emocional",
+      "caption": "Mis clientas no son clientas, son mi gente.",
+      "hashtags_sugeridos": ["#lashfamily", "#community", "#lashtech", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "20:00-22:00"
+    },
+    {
+      "id": 9,
+      "categoria": "emocional",
+      "caption": "Si pudiera pagarme con sonrisas, sería millonaria.",
+      "hashtags_sugeridos": ["#lashtech", "#happyclients", "#beautybusiness", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 10,
+      "categoria": "emocional",
+      "caption": "Llevar pestañas no te hace más guapa. Te hace MÁS TÚ.",
+      "hashtags_sugeridos": ["#beauty", "#lashes", "#confidence", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "20:00-22:00"
+    },
+
+    {
+      "id": 11,
+      "categoria": "viral",
+      "caption": "Cosas que aprendí siendo lash tech que no se enseñan en ningún curso 👇",
+      "hashtags_sugeridos": ["#lashtok", "#lashtechtok", "#fyp", "#parati", "#beautytok"],
+      "mejor_horario": "12:00-14:00"
+    },
+    {
+      "id": 12,
+      "categoria": "viral",
+      "caption": "Lo que NUNCA te diría tu lash tech (pero yo sí) 🚨",
+      "hashtags_sugeridos": ["#lashtok", "#fyp", "#beautytok", "#lashes", "#pestañas"],
+      "mejor_horario": "21:00-23:00"
+    },
+    {
+      "id": 13,
+      "categoria": "viral",
+      "caption": "POV: vienes a mi cabina por primera vez.",
+      "hashtags_sugeridos": ["#pov", "#lashtok", "#fyp", "#asmr", "#lashstudio"],
+      "mejor_horario": "21:00-23:00"
+    },
+    {
+      "id": 14,
+      "categoria": "viral",
+      "caption": "Tres cosas que arruinan tus extensiones y nadie te avisa.",
+      "hashtags_sugeridos": ["#lashtips", "#lashtok", "#fyp", "#beautytok", "#pestañas"],
+      "mejor_horario": "12:00-14:00"
+    },
+    {
+      "id": 15,
+      "categoria": "viral",
+      "caption": "Si tu lash tech no te hace ESTO, mejor cambia.",
+      "hashtags_sugeridos": ["#lashtok", "#fyp", "#beautytips", "#pestañas", "#lashesperts"],
+      "mejor_horario": "21:00-23:00"
+    },
+    {
+      "id": 16,
+      "categoria": "viral",
+      "caption": "Antes/después que me tuvo llorando una hora.",
+      "hashtags_sugeridos": ["#beforeafter", "#lashtok", "#fyp", "#transformation", "#pestañas"],
+      "mejor_horario": "12:00-14:00"
+    },
+    {
+      "id": 17,
+      "categoria": "viral",
+      "caption": "Lo que cobro vs lo que gano (siendo sincera).",
+      "hashtags_sugeridos": ["#emprendedora", "#lashbusiness", "#fyp", "#lashtok", "#beautybusiness"],
+      "mejor_horario": "21:00-23:00"
+    },
+    {
+      "id": 18,
+      "categoria": "viral",
+      "caption": "Tu mapping no se elige al azar, se calcula. Te explico.",
+      "hashtags_sugeridos": ["#lashmapping", "#lashtok", "#fyp", "#lashtech", "#beautyeducation"],
+      "mejor_horario": "12:00-14:00"
+    },
+    {
+      "id": 19,
+      "categoria": "viral",
+      "caption": "Esto es lo que pasa si te frotas los ojos con extensiones.",
+      "hashtags_sugeridos": ["#lashtips", "#lashtok", "#fyp", "#beautytok", "#pestañas"],
+      "mejor_horario": "21:00-23:00"
+    },
+    {
+      "id": 20,
+      "categoria": "viral",
+      "caption": "Mi opinión impopular sobre las pestañas de farmacia.",
+      "hashtags_sugeridos": ["#opinion", "#lashtok", "#fyp", "#beautytok", "#lashes"],
+      "mejor_horario": "21:00-23:00"
+    },
+
+    {
+      "id": 21,
+      "categoria": "educativo",
+      "caption": "Diferencia entre clásico, híbrido y volumen explicado para principiantes.",
+      "hashtags_sugeridos": ["#lashtech", "#beautyeducation", "#pestañas", "#lashesperts", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 22,
+      "categoria": "educativo",
+      "caption": "¿Por qué se te caen tan rápido las extensiones? Aquí los 5 motivos reales.",
+      "hashtags_sugeridos": ["#lashtips", "#lashtech", "#pestañas", "#beautyeducation", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 23,
+      "categoria": "educativo",
+      "caption": "Curvatura B vs C vs CC vs D: cuál te queda según la forma del ojo.",
+      "hashtags_sugeridos": ["#lashmapping", "#lashtech", "#pestañas", "#beautyeducation", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 24,
+      "categoria": "educativo",
+      "caption": "La verdad sobre el grosor 0.07: cuándo SÍ y cuándo NO.",
+      "hashtags_sugeridos": ["#lashtech", "#beautyeducation", "#pestañas", "#lashesperts", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 25,
+      "categoria": "educativo",
+      "caption": "¿Daña las extensiones a tus pestañas naturales? Spoiler: depende.",
+      "hashtags_sugeridos": ["#lashtips", "#lashtech", "#beautymyths", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 26,
+      "categoria": "educativo",
+      "caption": "Cuánto deberían durarte (de verdad) unas extensiones.",
+      "hashtags_sugeridos": ["#lashtips", "#lashtech", "#pestañas", "#beautyeducation", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 27,
+      "categoria": "educativo",
+      "caption": "Por qué un mantenimiento NO debe parecer un set completo.",
+      "hashtags_sugeridos": ["#lashtech", "#beautyeducation", "#pestañas", "#lashfill", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 28,
+      "categoria": "educativo",
+      "caption": "Limpieza de pestañas paso a paso (lo haces mal).",
+      "hashtags_sugeridos": ["#lashcare", "#lashtips", "#pestañas", "#beautyeducation", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 29,
+      "categoria": "educativo",
+      "caption": "Mapping según ojo redondo, almendrado, caído, separado.",
+      "hashtags_sugeridos": ["#lashmapping", "#lashtech", "#beautyeducation", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+    {
+      "id": 30,
+      "categoria": "educativo",
+      "caption": "Materiales que uso y por qué (sin patrocinio).",
+      "hashtags_sugeridos": ["#lashtech", "#beautyproducts", "#pestañas", "#lashesperts", "#pinkwinklz"],
+      "mejor_horario": "09:00-11:00"
+    },
+
+    {
+      "id": 31,
+      "categoria": "venta_directa",
+      "caption": "Tengo 3 huecos esta semana. ¿A quién le viene bien?",
+      "hashtags_sugeridos": ["#lashes[ciudad]", "#pestañas[ciudad]", "#beautysalon", "#lashtech", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+    {
+      "id": 32,
+      "categoria": "venta_directa",
+      "caption": "Promo de bienvenida solo para nuevas clientas: primera sesión a [precio].",
+      "hashtags_sugeridos": ["#promo", "#lashes[ciudad]", "#pestañas[ciudad]", "#beautypromo", "#pinkwinklz"],
+      "mejor_horario": "Jueves 18:00"
+    },
+    {
+      "id": 33,
+      "categoria": "venta_directa",
+      "caption": "Bono 3 mantenimientos con descuento. Inversión inteligente 💸",
+      "hashtags_sugeridos": ["#lashfill", "#bono", "#lashtech", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+    {
+      "id": 34,
+      "categoria": "venta_directa",
+      "caption": "Reservas para [mes] abiertas. Te dejo el link en bio.",
+      "hashtags_sugeridos": ["#reservas", "#lashtech", "#lashes[ciudad]", "#pestañas[ciudad]", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+    {
+      "id": 35,
+      "categoria": "venta_directa",
+      "caption": "Regala un servicio: tarjetas regalo disponibles 🎁",
+      "hashtags_sugeridos": ["#tarjetaregalo", "#lashes", "#regalo", "#beauty", "#pinkwinklz"],
+      "mejor_horario": "Domingo 19:00"
+    },
+    {
+      "id": 36,
+      "categoria": "venta_directa",
+      "caption": "Nueva técnica disponible: [nombre]. ¿Quieres probar?",
+      "hashtags_sugeridos": ["#nuevatecnica", "#lashtech", "#pestañas", "#novedades", "#pinkwinklz"],
+      "mejor_horario": "Jueves 18:00"
+    },
+    {
+      "id": 37,
+      "categoria": "venta_directa",
+      "caption": "Cumpleaños del mes: 15% off como regalo mío 💕",
+      "hashtags_sugeridos": ["#cumpleaños", "#promo", "#lashes", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+    {
+      "id": 38,
+      "categoria": "venta_directa",
+      "caption": "¿Eres de [zona]? Tengo cabina nueva y plazas para conocernos.",
+      "hashtags_sugeridos": ["#lashes[ciudad]", "#nuevacabina", "#lashtech", "#beauty[ciudad]", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+    {
+      "id": 39,
+      "categoria": "venta_directa",
+      "caption": "Última semana de la promo de [técnica].",
+      "hashtags_sugeridos": ["#promo", "#urgencia", "#lashes", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "Jueves 18:00"
+    },
+    {
+      "id": 40,
+      "categoria": "venta_directa",
+      "caption": "Reserva por WhatsApp y te confirmo en menos de 1h.",
+      "hashtags_sugeridos": ["#reserva", "#whatsappbusiness", "#lashes", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "Lunes 10:00"
+    },
+
+    {
+      "id": 41,
+      "categoria": "engagement",
+      "caption": "Comenta '🌸' si quieres que enseñe el proceso completo en directo.",
+      "hashtags_sugeridos": ["#community", "#lashlover", "#beautycommunity", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 42,
+      "categoria": "engagement",
+      "caption": "¿Cat eye o doll eye? Ese es el dilema 👀",
+      "hashtags_sugeridos": ["#poll", "#lashlover", "#cateye", "#dolleye", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 43,
+      "categoria": "engagement",
+      "caption": "Etiqueta a la amiga que necesita venir conmigo YA.",
+      "hashtags_sugeridos": ["#tagsomeone", "#lashlover", "#beautyfriends", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "20:00-21:00"
+    },
+    {
+      "id": 44,
+      "categoria": "engagement",
+      "caption": "Encuesta en stories: ¿qué quieres que enseñe esta semana?",
+      "hashtags_sugeridos": ["#poll", "#community", "#lashlover", "#beautycommunity", "#pinkwinklz"],
+      "mejor_horario": "10:00-11:00"
+    },
+    {
+      "id": 45,
+      "categoria": "engagement",
+      "caption": "Guarda este post para tu próxima cita 💾",
+      "hashtags_sugeridos": ["#savedpost", "#lashtips", "#beautyhacks", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 46,
+      "categoria": "engagement",
+      "caption": "Mándame foto de tus ojos y te digo qué te quedaría mejor.",
+      "hashtags_sugeridos": ["#lashmapping", "#consultadm", "#lashtech", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 47,
+      "categoria": "engagement",
+      "caption": "Si llegas a esta parte del vídeo, eres oficialmente mi clienta favorita.",
+      "hashtags_sugeridos": ["#community", "#lashlover", "#favclient", "#beautycommunity", "#pinkwinklz"],
+      "mejor_horario": "20:00-22:00"
+    },
+    {
+      "id": 48,
+      "categoria": "engagement",
+      "caption": "Comparte si conoces a alguien que necesite este recordatorio.",
+      "hashtags_sugeridos": ["#comparte", "#lashtips", "#beautycommunity", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 49,
+      "categoria": "engagement",
+      "caption": "Cuéntame en comentarios: ¿llevas extensiones o nunca te has atrevido?",
+      "hashtags_sugeridos": ["#community", "#lashlover", "#beautycommunity", "#pestañas", "#pinkwinklz"],
+      "mejor_horario": "19:00-21:00"
+    },
+    {
+      "id": 50,
+      "categoria": "engagement",
+      "caption": "¿Me sigues por las pestañas o por mi humor? Sé sincera 😂",
+      "hashtags_sugeridos": ["#community", "#lashlover", "#beautycommunity", "#humor", "#pinkwinklz"],
+      "mejor_horario": "20:00-22:00"
+    }
+  ]
+}

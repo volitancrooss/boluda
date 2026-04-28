@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Factura — @pinkwinklz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --rosa: #E91E63;
+    --rosa-pastel: #FCE4EC;
+    --negro: #1A1A1A;
+    --gris: #6b6b6b;
+    --gris-claro: #e5e5e5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f0f0;
+    color: var(--negro);
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    background: white;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    padding: 22mm 18mm;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 36px;
+    padding-bottom: 18px;
+    border-bottom: 3px solid var(--rosa);
+  }
+  .brand-name {
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1;
+  }
+  .brand-name span { color: var(--rosa); }
+  .brand-tagline {
+    font-size: 11px;
+    color: var(--gris);
+    margin-top: 4px;
+    letter-spacing: 0.5px;
+  }
+  .invoice-meta {
+    text-align: right;
+  }
+  .invoice-meta .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--gris);
+  }
+  .invoice-meta .number {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--rosa);
+    margin: 4px 0;
+    line-height: 1;
+  }
+  .invoice-meta .date {
+    font-size: 11px;
+    color: var(--negro);
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .info-block {
+    background: var(--rosa-pastel);
+    padding: 16px 18px;
+    border-radius: 8px;
+  }
+  .info-block h3 {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--rosa);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .editable {
+    display: block;
+    font-size: 12px;
+    line-height: 1.7;
+    outline: none;
+    min-height: 16px;
+  }
+  .editable:focus {
+    background: rgba(255,255,255,0.5);
+    border-radius: 3px;
+  }
+  .editable strong { font-weight: 700; }
+
+  table.lines {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+  }
+  table.lines thead th {
+    background: var(--negro);
+    color: white;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+  }
+  table.lines thead th.right { text-align: right; }
+  table.lines thead th.center { text-align: center; }
+  table.lines tbody td {
+    padding: 12px;
+    font-size: 12px;
+    border-bottom: 1px solid var(--gris-claro);
+    outline: none;
+  }
+  table.lines tbody td:focus {
+    background: var(--rosa-pastel);
+  }
+  table.lines tbody td.right { text-align: right; }
+  table.lines tbody td.center { text-align: center; }
+
+  .totals {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 32px;
+  }
+  .totals-table {
+    min-width: 280px;
+  }
+  .totals-table .row {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 0;
+    font-size: 12px;
+  }
+  .totals-table .row.total {
+    border-top: 2px solid var(--rosa);
+    padding-top: 10px;
+    margin-top: 6px;
+    font-size: 16px;
+    font-weight: 800;
+    color: var(--rosa);
+  }
+
+  .payment {
+    background: var(--rosa-pastel);
+    border-radius: 8px;
+    padding: 16px 18px;
+    margin-bottom: 24px;
+  }
+  .payment h3 {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--rosa);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  .payment-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    font-size: 12px;
+  }
+
+  .legal {
+    font-size: 9px;
+    color: var(--gris);
+    line-height: 1.5;
+    border-top: 1px solid var(--gris-claro);
+    padding-top: 12px;
+    margin-top: 24px;
+  }
+
+  .toolbar {
+    position: sticky;
+    top: 0;
+    background: var(--negro);
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 11px;
+    z-index: 100;
+  }
+  .toolbar button {
+    background: var(--rosa);
+    border: none;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-left: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  @media print {
+    body { background: white; }
+    .toolbar { display: none; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      max-width: none;
+      min-height: 0;
+    }
+    @page { size: A4; margin: 0; }
+    .editable { background: transparent !important; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  ✏️ Plantilla editable: haz click en cualquier campo para modificarlo · <button onclick="window.print()">Imprimir / PDF</button>
+</div>
+
+<div class="page">
+  <header>
+    <div>
+      <div class="brand-name">@<span>pinkwinklz</span></div>
+      <div class="brand-tagline">Calima Digital · Lash Studio</div>
+    </div>
+    <div class="invoice-meta">
+      <div class="label">Factura nº</div>
+      <div class="number" contenteditable="true">2026-001</div>
+      <div class="date">Fecha emisión: <span contenteditable="true">15/05/2026</span></div>
+      <div class="date">Fecha servicio: <span contenteditable="true">12/05/2026</span></div>
+    </div>
+  </header>
+
+  <div class="grid-2">
+    <div class="info-block">
+      <h3>De</h3>
+      <span class="editable" contenteditable="true">
+        <strong>Nombre Apellidos</strong><br/>
+        NIF: 00000000X<br/>
+        Calle ___, ___<br/>
+        Madrid, 28000<br/>
+        +34 600 00 00 00<br/>
+        hola@pinkwinklz.com
+      </span>
+    </div>
+    <div class="info-block">
+      <h3>Para</h3>
+      <span class="editable" contenteditable="true">
+        <strong>Nombre clienta</strong><br/>
+        NIF: 00000000X<br/>
+        Dirección<br/>
+        Ciudad, código postal<br/>
+        email@cliente.com
+      </span>
+    </div>
+  </div>
+
+  <table class="lines">
+    <thead>
+      <tr>
+        <th style="width: 50%;">Concepto</th>
+        <th class="center" style="width: 12%;">Cant.</th>
+        <th class="right" style="width: 19%;">Precio unit.</th>
+        <th class="right" style="width: 19%;">Total</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td contenteditable="true">Sesión de volumen híbrido</td>
+        <td class="center" contenteditable="true">1</td>
+        <td class="right" contenteditable="true">65,00 €</td>
+        <td class="right" contenteditable="true">65,00 €</td>
+      </tr>
+      <tr>
+        <td contenteditable="true">&nbsp;</td>
+        <td class="center" contenteditable="true">&nbsp;</td>
+        <td class="right" contenteditable="true">&nbsp;</td>
+        <td class="right" contenteditable="true">&nbsp;</td>
+      </tr>
+      <tr>
+        <td contenteditable="true">&nbsp;</td>
+        <td class="center" contenteditable="true">&nbsp;</td>
+        <td class="right" contenteditable="true">&nbsp;</td>
+        <td class="right" contenteditable="true">&nbsp;</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="totals">
+    <div class="totals-table">
+      <div class="row">
+        <span>Base imponible</span>
+        <span contenteditable="true">65,00 €</span>
+      </div>
+      <div class="row">
+        <span>IVA (21%) <em style="font-size:10px;color:var(--gris)">si aplica</em></span>
+        <span contenteditable="true">13,65 €</span>
+      </div>
+      <div class="row total">
+        <span>TOTAL</span>
+        <span contenteditable="true">78,65 €</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="payment">
+    <h3>Forma de pago</h3>
+    <div class="payment-grid">
+      <div>
+        <strong>Bizum:</strong> <span contenteditable="true">+34 600 00 00 00</span><br/>
+        <strong>Efectivo:</strong> en cabina<br/>
+        <strong>Transferencia:</strong> ver IBAN
+      </div>
+      <div>
+        <strong>IBAN:</strong><br/>
+        <span contenteditable="true">ES00 0000 0000 0000 0000 0000</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="legal">
+    Documento emitido conforme a la normativa fiscal española vigente. Si la actividad está acogida al régimen de estimación objetiva (módulos) o no procede repercutir IVA, eliminar la línea de IVA. Consulta con tu gestoría. <strong>[REVISAR CON GESTORÍA]</strong> el régimen fiscal aplicable a tu situación específica antes de emitir facturas reales.
+  </div>
+</div>
+</body>
+</html>

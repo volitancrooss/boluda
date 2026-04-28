@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cuidados de tus pestañas — @pinkwinklz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --rosa: #E91E63;
+    --rosa-pastel: #FCE4EC;
+    --rosa-medio: #F8BBD0;
+    --negro: #1A1A1A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f0f0;
+    color: var(--negro);
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    background: linear-gradient(180deg, #fff 0%, var(--rosa-pastel) 100%);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    padding: 22mm 18mm;
+    position: relative;
+    overflow: hidden;
+  }
+  .deco {
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 280px;
+    height: 280px;
+    background: var(--rosa-medio);
+    border-radius: 50%;
+    opacity: 0.4;
+    z-index: 0;
+  }
+  .deco-2 {
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 320px;
+    height: 320px;
+    background: var(--rosa);
+    border-radius: 50%;
+    opacity: 0.08;
+    z-index: 0;
+  }
+  .content { position: relative; z-index: 1; }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--rosa);
+    padding-bottom: 14px;
+    margin-bottom: 24px;
+  }
+  .brand-name {
+    font-weight: 800;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+  }
+  .brand-name span { color: var(--rosa); }
+  .brand-sub {
+    font-size: 11px;
+    color: #6b6b6b;
+    margin-top: 2px;
+  }
+  .badge {
+    display: inline-block;
+    background: var(--rosa);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 6px 12px;
+    border-radius: 999px;
+  }
+
+  h1 {
+    font-size: 36px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 24px 0 8px;
+    color: var(--negro);
+  }
+  h1 .accent { color: var(--rosa); }
+  .subtitle {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 28px;
+    font-style: italic;
+  }
+
+  .section {
+    background: white;
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 14px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+  }
+  .section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .section-title .icon {
+    width: 32px;
+    height: 32px;
+    background: var(--rosa-pastel);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+  }
+  .section-title h2 {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--rosa);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+  ul li {
+    font-size: 12px;
+    padding: 5px 0 5px 22px;
+    position: relative;
+    line-height: 1.5;
+  }
+  ul li::before {
+    content: '✿';
+    color: var(--rosa);
+    position: absolute;
+    left: 0;
+    font-size: 13px;
+  }
+  ul.warning li::before {
+    content: '✗';
+    color: #d32f2f;
+  }
+
+  .highlight-box {
+    background: linear-gradient(135deg, var(--rosa) 0%, #F06292 100%);
+    color: white;
+    border-radius: 14px;
+    padding: 16px 20px;
+    margin: 16px 0;
+    text-align: center;
+  }
+  .highlight-box .big {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .highlight-box .small {
+    font-size: 11px;
+    opacity: 0.9;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  footer {
+    margin-top: 24px;
+    text-align: center;
+    font-size: 11px;
+    color: #888;
+    padding-top: 16px;
+    border-top: 1px solid #e5e5e5;
+  }
+  footer .heart { color: var(--rosa); }
+
+  @media print {
+    body { background: white; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      max-width: none;
+      min-height: 0;
+    }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="deco"></div>
+  <div class="deco-2"></div>
+
+  <div class="content">
+    <header>
+      <div>
+        <div class="brand-name">@<span>pinkwinklz</span></div>
+        <div class="brand-sub">Calima Digital · Lash Studio</div>
+      </div>
+      <div class="badge">Post-cuidados</div>
+    </header>
+
+    <h1>Cuida tus pestañas <br/>como lo que son: <span class="accent">una inversión</span> 💕</h1>
+    <p class="subtitle">Sigue estos cuidados y te durarán hasta el último día.</p>
+
+    <!-- 24h -->
+    <div class="section">
+      <div class="section-title">
+        <div class="icon">⏱</div>
+        <h2>Las primeras 24 horas</h2>
+      </div>
+      <ul class="warning">
+        <li>Nada de agua directa en los ojos.</li>
+        <li>Nada de vapor: sauna, plancha, cocinar al vapor.</li>
+        <li>Nada de gimnasio intenso (el sudor afecta al curado del adhesivo).</li>
+      </ul>
+      <ul style="margin-top: 6px;">
+        <li>Dormir boca arriba si te es posible.</li>
+      </ul>
+    </div>
+
+    <!-- Rutina diaria -->
+    <div class="section">
+      <div class="section-title">
+        <div class="icon">🌸</div>
+        <h2>A partir del segundo día — rutina</h2>
+      </div>
+      <ul>
+        <li>Limpia tus pestañas <strong>cada 2 días</strong> con espuma específica para extensiones y cepillito.</li>
+        <li>Peínalas con cepillito por la mañana.</li>
+        <li>NO frotes los ojos en seco. Si lloras, sécate dando golpecitos.</li>
+      </ul>
+    </div>
+
+    <!-- Cosas que las arruinan -->
+    <div class="section">
+      <div class="section-title">
+        <div class="icon">⚠️</div>
+        <h2>Cosas que las arruinan</h2>
+      </div>
+      <ul class="warning">
+        <li>Desmaquillantes bifásicos o con aceite.</li>
+        <li>Cremas oculares densas.</li>
+        <li>Pestañas postizas encima.</li>
+        <li>Rizadores.</li>
+        <li>Máscaras (excepto las específicas para extensiones).</li>
+      </ul>
+    </div>
+
+    <!-- Cuándo volver -->
+    <div class="highlight-box">
+      <div class="big">Relleno cada 2-3 semanas</div>
+      <div class="small">Set completo nuevo cada 2-3 meses</div>
+    </div>
+
+    <footer>
+      Cualquier duda: respóndeme aquí mismo a este chat <span class="heart">💕</span><br/>
+      <strong>@pinkwinklz</strong> · Calima Digital
+    </footer>
+  </div>
+</div>
+</body>
+</html>

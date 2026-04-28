@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ficha de cliente — @pinkwinklz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --rosa: #E91E63;
+    --rosa-pastel: #FCE4EC;
+    --negro: #1A1A1A;
+    --gris: #6b6b6b;
+    --gris-claro: #e5e5e5;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', sans-serif;
+    background: #f0f0f0;
+    color: var(--negro);
+    -webkit-font-smoothing: antialiased;
+  }
+  .page {
+    max-width: 210mm;
+    min-height: 297mm;
+    margin: 24px auto;
+    background: white;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.08);
+    padding: 18mm 16mm;
+  }
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--rosa);
+    padding-bottom: 12px;
+    margin-bottom: 18px;
+  }
+  .brand-name {
+    font-size: 16px;
+    font-weight: 800;
+  }
+  .brand-name span { color: var(--rosa); }
+  .brand-sub {
+    font-size: 10px;
+    color: var(--gris);
+  }
+  .doc-id {
+    font-size: 10px;
+    color: var(--gris);
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+
+  h1 {
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    font-size: 11px;
+    color: var(--gris);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+  }
+
+  .section {
+    background: var(--rosa-pastel);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+  }
+  .section h2 {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--rosa);
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid rgba(233, 30, 99, 0.2);
+    padding-bottom: 6px;
+  }
+
+  .field-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 16px;
+  }
+  .field-grid-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px 16px;
+  }
+  .field {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+  .field label {
+    display: block;
+    font-size: 9px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--gris);
+    margin-bottom: 2px;
+    font-weight: 600;
+  }
+  .line {
+    display: block;
+    border-bottom: 1px solid var(--negro);
+    height: 16px;
+    background: white;
+    border-radius: 2px;
+    padding: 0 4px;
+    outline: none;
+  }
+  .line:focus { background: #fffbe6; }
+
+  .checkbox-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 11px;
+  }
+  .checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .checkbox {
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 1.5px solid var(--negro);
+    border-radius: 2px;
+    background: white;
+  }
+
+  .signature {
+    margin-top: 18px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .sign {
+    border-top: 1px solid var(--negro);
+    padding-top: 4px;
+    text-align: center;
+    font-size: 10px;
+    color: var(--gris);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  .sign-line { height: 36px; }
+
+  footer {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 9px;
+    color: var(--gris);
+    border-top: 1px solid var(--gris-claro);
+    padding-top: 8px;
+  }
+
+  .toolbar {
+    position: sticky;
+    top: 0;
+    background: var(--negro);
+    color: white;
+    padding: 8px 16px;
+    text-align: center;
+    font-size: 11px;
+    z-index: 100;
+  }
+  .toolbar button {
+    background: var(--rosa);
+    border: none;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 4px;
+    margin-left: 8px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 600;
+  }
+
+  @media print {
+    body { background: white; }
+    .toolbar { display: none; }
+    .page {
+      margin: 0;
+      box-shadow: none;
+      max-width: none;
+      min-height: 0;
+      padding: 14mm 14mm;
+    }
+    @page { size: A4; margin: 0; }
+    .line { background: transparent !important; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  ✏️ Imprimible y editable · <button onclick="window.print()">Imprimir / PDF</button>
+</div>
+
+<div class="page">
+  <header>
+    <div>
+      <div class="brand-name">@<span>pinkwinklz</span></div>
+      <div class="brand-sub">Calima Digital · Lash Studio</div>
+    </div>
+    <div class="doc-id">
+      Ficha cliente nº: <span contenteditable="true">_______</span><br/>
+      Fecha: <span contenteditable="true">___/___/______</span>
+    </div>
+  </header>
+
+  <h1>Ficha de cliente</h1>
+  <div class="subtitle">Confidencial · Solo para uso profesional</div>
+
+  <!-- Datos personales -->
+  <div class="section">
+    <h2>1. Datos personales</h2>
+    <div class="field-grid-2">
+      <div class="field">
+        <label>Nombre completo</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>DNI</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Fecha nacimiento</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Teléfono</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Instagram</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+    </div>
+    <div class="field" style="margin-top: 6px;">
+      <label>¿Cómo nos conoció?</label>
+      <div class="checkbox-row" style="margin-top: 4px;">
+        <div class="checkbox-item"><span class="checkbox"></span>Instagram</div>
+        <div class="checkbox-item"><span class="checkbox"></span>TikTok</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Recomendación</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Google</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Otro</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Salud -->
+  <div class="section">
+    <h2>2. Salud y alergias</h2>
+    <div class="field">
+      <label>Alergias conocidas</label>
+      <span class="line" contenteditable="true">&nbsp;</span>
+    </div>
+    <div class="field" style="margin-top: 6px;">
+      <label>Tratamiento médico en curso</label>
+      <span class="line" contenteditable="true">&nbsp;</span>
+    </div>
+    <div class="checkbox-row" style="margin-top: 8px;">
+      <div class="checkbox-item"><span class="checkbox"></span>Sensibilidad ocular</div>
+      <div class="checkbox-item"><span class="checkbox"></span>Lentillas</div>
+      <div class="checkbox-item"><span class="checkbox"></span>Embarazo / lactancia</div>
+      <div class="checkbox-item"><span class="checkbox"></span>Enfermedad ocular activa</div>
+    </div>
+  </div>
+
+  <!-- Historial -->
+  <div class="section">
+    <h2>3. Historial pestañas</h2>
+    <div class="field-grid-2">
+      <div class="field">
+        <label>¿Primera vez? (Sí / No)</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Volumen anterior</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Pegamento previo</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Última sesión</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+    </div>
+    <div class="field" style="margin-top: 6px;">
+      <label>Reacciones previas</label>
+      <span class="line" contenteditable="true">&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- Estilo -->
+  <div class="section">
+    <h2>4. Estilo deseado</h2>
+    <div class="field">
+      <label>Mapa</label>
+      <div class="checkbox-row">
+        <div class="checkbox-item"><span class="checkbox"></span>Cat eye</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Doll eye</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Squirrel</div>
+        <div class="checkbox-item"><span class="checkbox"></span>Natural</div>
+      </div>
+    </div>
+    <div class="field-grid-3" style="margin-top: 8px;">
+      <div class="field">
+        <label>Curvatura</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Grosor (mm)</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+      <div class="field">
+        <label>Longitud (mm)</label>
+        <span class="line" contenteditable="true">&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Notas -->
+  <div class="section">
+    <h2>5. Notas privadas</h2>
+    <div class="field">
+      <span class="line" style="height: 28px;" contenteditable="true">&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- Consentimiento -->
+  <div class="section">
+    <h2>6. Consentimiento</h2>
+    <div class="checkbox-row">
+      <div class="checkbox-item"><span class="checkbox"></span>Consentimiento informado firmado</div>
+      <div class="checkbox-item"><span class="checkbox"></span>Autoriza uso de imagen (sin rostro)</div>
+    </div>
+  </div>
+
+  <div class="signature">
+    <div>
+      <div class="sign-line"></div>
+      <div class="sign">Firma clienta · Fecha</div>
+    </div>
+    <div>
+      <div class="sign-line"></div>
+      <div class="sign">Firma profesional · Fecha</div>
+    </div>
+  </div>
+
+  <footer>
+    @pinkwinklz · Calima Digital — Datos tratados conforme RGPD (UE) 2016/679
+  </footer>
+</div>
+</body>
+</html>
